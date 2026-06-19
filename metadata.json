@@ -1,0 +1,6 @@
+{
+  "name": "Mind Spark Live Leaderboard",
+  "description": "A modern, highly interactive Live Leaderboard for the 'Mind Spark' Psychology Society, showing monthly rankings, score searches, and live CSV updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
